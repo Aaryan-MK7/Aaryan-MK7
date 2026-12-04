@@ -53,11 +53,6 @@ This is a newer GitHub account focused on a specific set of deep machine learnin
 <td><sub>In development</sub></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Aaryan-MK7/BlackBox"> <strong>BlackBox</strong></a></td>
-<td><sub>Local-first reliability lab for recreating service failures, testing recovery strategies, and validating fixes against correctness and performance checks.</sub></td>
-<td><sub>In development</sub></td>
-</tr>
-<tr>
 <td><a href="https://github.com/Aaryan-MK7/Crimson"> <strong>Crimson</strong></a></td>
 <td><sub>Community-powered social platform with a Django REST backend and PostgreSQL data layer.</sub></td>
 <td><a href="https://crimson-demo.onrender.com"><img src="https://img.shields.io/website?url=https%3A%2F%2Fcrimson-demo.onrender.com%2Flogin%2F&amp;label=demo%20deployment" alt="Crimson demo deployment availability"></a><br><sub><a href="https://crimson-demo.onrender.com">Open demo ↗</a> · Portfolio environment</sub></td>

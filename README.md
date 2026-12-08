@@ -48,12 +48,12 @@ This is a newer GitHub account focused on a specific set of deep machine learnin
 <td><sub>In development</sub></td>
 </tr>
 <tr>
-<td><strong>Neuron</strong></td>
+<td><a href="https://github.com/Aaryan-MK7/Neuron"> <strong>Neuron</strong></a></td>
 <td><sub>Intelligent, observable AI inference infrastructure. A planned self-hosted platform for connecting inference runtimes, routing requests, and optimizing latency, throughput, and cache reuse using live telemetry.</sub></td>
 <td><sub>Planned · Standalone open-source product</sub></td>
 </tr>
 <tr>
-<td><strong>Nexus</strong></td>
+<td><a href="https://github.com/Aaryan-MK7/Nexus"> <strong>Nexus</strong></a></td>
 <td><sub>Personal distributed computing. A planned platform that connects trusted machines into a private cluster, with resource-aware scheduling, independent task execution, failure recovery, and distributed observability.</sub></td>
 <td><sub>Planned · Standalone open-source product</sub></td>
 </tr>

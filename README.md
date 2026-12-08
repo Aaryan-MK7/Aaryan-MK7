@@ -45,7 +45,7 @@ This is a newer GitHub account focused on a specific set of deep machine learnin
 <tr>
 <td><a href="https://github.com/Aaryan-MK7/Ripple"> <strong>Ripple</strong></a></td>
 <td><sub>Intelligent software development infrastructure for cross-repository change intelligence, service dependencies, contract management, and agent coordination.</sub></td>
-<td><sub>In development</sub></td>
+<td>—</td>
 </tr>
 <tr>
 <td><a href="https://github.com/Aaryan-MK7/Neuron"> <strong>Neuron</strong></a></td>

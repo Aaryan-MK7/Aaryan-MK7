@@ -4,7 +4,7 @@
 
 ### CS specialization @ University of Alberta
 
-Trying to build reliable systems, intelligent developer tools, and products that make my life easier.
+Building toward independently usable, open-source developer infrastructure: code intelligence, AI inference, and distributed computing.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://aaryan-mk7.github.io/AaryanMk-profile/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aaryanm05/)
@@ -43,14 +43,19 @@ This is a newer GitHub account focused on a specific set of deep machine learnin
 </thead>
 <tbody>
 <tr>
-<td><a href="https://github.com/Aaryan-MK7/Packet"> <strong>Packet</strong></a></td>
-<td><sub>Multi-agent intelligence layer that reconciles scattered documents and coordinates agents to assemble unified, context-rich knowledge packets.</sub></td>
+<td><a href="https://github.com/Aaryan-MK7/Ripple"> <strong>Ripple</strong></a></td>
+<td><sub>Intelligent software development infrastructure for cross-repository change intelligence, service dependencies, contract management, and agent coordination.</sub></td>
 <td><sub>In development</sub></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Aaryan-MK7/Ripple"> <strong>Ripple</strong></a></td>
-<td><sub>Local intelligence layer that maps code, databases, services, and dependencies, then coordinates agents to propagate changes safely across a system.</sub></td>
-<td><sub>In development</sub></td>
+<td><strong>Neuron</strong></td>
+<td><sub>Intelligent, observable AI inference infrastructure. A planned self-hosted platform for connecting inference runtimes, routing requests, and optimizing latency, throughput, and cache reuse using live telemetry.</sub></td>
+<td><sub>Planned · Standalone open-source product</sub></td>
+</tr>
+<tr>
+<td><strong>Nexus</strong></td>
+<td><sub>Personal distributed computing. A planned platform that connects trusted machines into a private cluster, with resource-aware scheduling, independent task execution, failure recovery, and distributed observability.</sub></td>
+<td><sub>Planned · Standalone open-source product</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/Aaryan-MK7/Crimson"> <strong>Crimson</strong></a></td>
@@ -71,6 +76,16 @@ This is a newer GitHub account focused on a specific set of deep machine learnin
 </table>
 
 <sub>These links are demonstration environments, not production deployments. Crimson and Bridge run on free Render services and may take about a minute to wake after inactivity. Ticketjack’s linked experience is a browser-local demo of the workflows in the full-scale Android application.</sub>
+
+### Infrastructure direction
+
+**Neuron — observe, route, optimize, and manage AI computation.** Combines the Neuron and Switchyard concepts into one inference infrastructure product. The planned Go gateway will sit between applications and existing runtimes such as llama.cpp and vLLM, with telemetry-informed routing, GPU observability, cache intelligence, and reproducible benchmarks. Existing runtimes execute the models; a custom transformer runtime or GPU kernels are not prerequisites.
+
+**Nexus — connect, coordinate, and use computing resources across machines.** The planned Go control plane and workers will use gRPC, persistent job state, and resource-aware scheduling to execute independent tasks across trusted computers. Initial priorities are worker enrollment, heartbeats, remote execution, failure recovery, and a live cluster dashboard. Workloads must be independently executable or explicitly divided into tasks.
+
+Both are intended as independently usable, open-source developer infrastructure products—not just engineering demos. Nexus is the first implementation priority; a future integration could let it manage machines hosting Neuron workers without making either product depend on the other.
+
+Planned shared foundations include Go, OpenTelemetry, Prometheus, SQLite, and React/TypeScript dashboards. The descriptions above are product goals, not released capabilities or benchmark claims.
 
 ## 🧰 Languages and tools
 

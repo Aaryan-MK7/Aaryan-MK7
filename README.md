@@ -29,7 +29,7 @@ This is a newer GitHub account focused on a specific set of deep machine learnin
 | :--- | :--- | :---: |
 | **Bank of Montreal** | Software Engineering Intern | `2026–27` |
 | **ARO Robotic Systems** | Software Engineering Intern | `2025` |
-| **Naukri · InfoEdge** | Machine Learning Intern | `2024` |
+| **Naukri · InfoEdge** | Software Engineering Intern | `2024` |
 
 ## Featured projects
 

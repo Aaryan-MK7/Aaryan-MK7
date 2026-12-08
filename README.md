@@ -45,17 +45,17 @@ This is a newer GitHub account focused on a specific set of deep machine learnin
 <tr>
 <td><a href="https://github.com/Aaryan-MK7/Ripple"> <strong>Ripple</strong></a></td>
 <td><sub>Intelligent software development infrastructure for cross-repository change intelligence, service dependencies, contract management, and agent coordination.</sub></td>
-<td>—</td>
+<td><a href="https://aaryan-mk7.github.io/Ripple/"><img src="https://img.shields.io/website?url=https%3A%2F%2Faaryan-mk7.github.io%2FRipple%2F&amp;label=live%20site" alt="Ripple live site availability"></a><br><sub><a href="https://aaryan-mk7.github.io/Ripple/">Live site ↗</a> · Documentation and setup</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/Aaryan-MK7/Neuron"> <strong>Neuron</strong></a></td>
-<td><sub>Intelligent, observable AI inference infrastructure. A planned self-hosted platform for connecting inference runtimes, routing requests, and optimizing latency, throughput, and cache reuse using live telemetry.</sub></td>
-<td><sub>Planned · Standalone open-source product</sub></td>
+<td><sub>Intelligent, observable AI inference infrastructure. Building a self-hosted platform for connecting inference runtimes, routing requests, and optimizing latency, throughput, and cache reuse using live telemetry.</sub></td>
+<td><sub>In development</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/Aaryan-MK7/Nexus"> <strong>Nexus</strong></a></td>
-<td><sub>Personal distributed computing. A planned platform that connects trusted machines into a private cluster, with resource-aware scheduling, independent task execution, failure recovery, and distributed observability.</sub></td>
-<td><sub>Planned · Standalone open-source product</sub></td>
+<td><sub>Personal distributed computing. Building a platform to connect trusted machines into a private cluster, with resource-aware scheduling, independent task execution, failure recovery, and distributed observability.</sub></td>
+<td><sub>In development</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/Aaryan-MK7/Crimson"> <strong>Crimson</strong></a></td>
@@ -75,17 +75,17 @@ This is a newer GitHub account focused on a specific set of deep machine learnin
 </tbody>
 </table>
 
-<sub>These links are demonstration environments, not production deployments. Crimson and Bridge run on free Render services and may take about a minute to wake after inactivity. Ticketjack’s linked experience is a browser-local demo of the workflows in the full-scale Android application.</sub>
+<sub>Ripple’s live site hosts documentation and setup guides; the workbench runs locally. The other linked experiences are demonstration environments, not production deployments. Crimson and Bridge run on free Render services and may take about a minute to wake after inactivity. Ticketjack’s linked experience is a browser-local demo of the workflows in the full-scale Android application.</sub>
 
 ### Infrastructure direction
 
-**Neuron — observe, route, optimize, and manage AI computation.** Combines the Neuron and Switchyard concepts into one inference infrastructure product. The planned Go gateway will sit between applications and existing runtimes such as llama.cpp and vLLM, with telemetry-informed routing, GPU observability, cache intelligence, and reproducible benchmarks. Existing runtimes execute the models; a custom transformer runtime or GPU kernels are not prerequisites.
+**Neuron — observe, route, optimize, and manage AI computation.** Combines the Neuron and Switchyard concepts into one inference infrastructure product. The Go gateway is being developed to sit between applications and existing runtimes such as llama.cpp and vLLM, with telemetry-informed routing, GPU observability, cache intelligence, and reproducible benchmarks. Existing runtimes execute the models; a custom transformer runtime or GPU kernels are not prerequisites.
 
-**Nexus — connect, coordinate, and use computing resources across machines.** The planned Go control plane and workers will use gRPC, persistent job state, and resource-aware scheduling to execute independent tasks across trusted computers. Initial priorities are worker enrollment, heartbeats, remote execution, failure recovery, and a live cluster dashboard. Workloads must be independently executable or explicitly divided into tasks.
+**Nexus — connect, coordinate, and use computing resources across machines.** The Go control plane and workers are being developed to use gRPC, persistent job state, and resource-aware scheduling to execute independent tasks across trusted computers. Initial priorities are worker enrollment, heartbeats, remote execution, failure recovery, and a live cluster dashboard. Workloads must be independently executable or explicitly divided into tasks.
 
 Both are intended as independently usable, open-source developer infrastructure products—not just engineering demos. Nexus is the first implementation priority; a future integration could let it manage machines hosting Neuron workers without making either product depend on the other.
 
-Planned shared foundations include Go, OpenTelemetry, Prometheus, SQLite, and React/TypeScript dashboards. The descriptions above are product goals, not released capabilities or benchmark claims.
+The technology direction includes Go, OpenTelemetry, Prometheus, SQLite, and React/TypeScript dashboards. Neuron and Nexus are in development; the descriptions above outline product goals, not released capabilities or benchmark claims.
 
 ## 🧰 Languages and tools
 
